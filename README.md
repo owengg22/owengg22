@@ -1,4 +1,4 @@
-![Orleans Owen Syah: biomedical instrumentation, embedded systems, and IoT telemetry](./banner.svg)
+![Orleans Owen Syah: biomedical instrumentation, embedded systems, and IoT telemetry](https://raw.githubusercontent.com/owengg22/owengg22/a2c1fad45e56805860acf972ad42aea54eb136e2/banner.svg)
 
 <div align="center">
 
