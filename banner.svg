@@ -1,33 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Orleans Owen Syah</title>
-  <desc id="desc">Biomedical instrumentation, embedded systems, and IoT telemetry. A dark technical banner with a cyan waveform and amber circuit traces.</desc>
+  <desc id="desc">Biomedical instrumentation, embedded systems, and IoT telemetry. Pink puzzle pieces and a golden square form a beating pixel heart.</desc>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#203044" stroke-width="1"/></pattern>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1422"/><stop offset="1" stop-color="#13253a"/></linearGradient>
+    <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse" x="7" y="27">
+      <rect width="26" height="26" rx="4" fill="#292248"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#16122c"/>
+      <stop offset=".24" stop-color="#16122c" stop-opacity="0"/>
+    </linearGradient>
+    <g id="pixel">
+      <rect width="26" height="26" rx="3"/>
+      <path d="M4 4H22" stroke="#fff1d7" stroke-width="3" opacity=".7"/>
+      <path d="M3 23H23" stroke="#5a123f" stroke-width="3" opacity=".22"/>
+    </g>
+    <path id="star" d="M-3-12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" fill="#90f6df"/>
   </defs>
   <style>
-    .signal { stroke-dasharray: 42 330; animation: flow 4s linear infinite; }
-    .chip { animation: pulse 4s ease-in-out infinite; }
-    .node { transform-box: fill-box; transform-origin: center; animation: beacon 4s ease-in-out infinite; }
-    @keyframes flow { from { stroke-dashoffset: 372; } to { stroke-dashoffset: 0; } }
-    @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
-    @keyframes beacon { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.35); } }
-    @media (prefers-reduced-motion: reduce) { .signal,.chip,.node { animation: none; } }
+    @keyframes fit {
+      0% {opacity:0;transform:translate(var(--x),var(--y))}
+      14% {opacity:1}
+      54% {transform:translate(var(--x),-31px)}
+      86% {transform:translate(0,-31px)}
+      100% {transform:translate(0,0)}
+    }
+    @keyframes lock {
+      0% {opacity:0;transform:translate(155px,-124px)}
+      20%,55% {opacity:1;transform:translate(62px,-62px)}
+      80% {transform:translate(0,-62px)}
+      100% {transform:translate(0,0)}
+    }
+    @keyframes pulse {
+      0%,36%,100% {transform:scale(1)}
+      9% {transform:scale(1.055)}
+      17% {transform:scale(1)}
+      24% {transform:scale(1.026)}
+    }
+    @keyframes shine {0%,100% {opacity:.25} 50% {opacity:1}}
+    @keyframes reveal {from {opacity:0;transform:translateY(9px)} to {opacity:1;transform:translateY(0)}}
+    @media (prefers-reduced-motion:no-preference) {
+      .piece {animation:fit 1.35s ease-in-out var(--delay) backwards}
+      .gold {animation:lock 3s ease-in-out 9s backwards}
+      .heart {transform-origin:929px 180px;animation:pulse 2s ease-in-out 12s infinite}
+      .spark {animation:shine 3s ease-in-out var(--delay) infinite}
+      text {animation:reveal .8s ease-out var(--delay) backwards}
+    }
   </style>
-  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
-  <rect x="800" width="480" height="320" fill="url(#grid)" opacity=".55"/>
-  <path d="M48 48h44" stroke="#5eead4" stroke-width="4"/>
-  <text x="48" y="86" fill="#5eead4" font-family="monospace" font-size="14" letter-spacing="3">ENGINEERING PORTFOLIO</text>
-  <text x="44" y="154" fill="#f1f5f9" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="700">Orleans Owen Syah</text>
-  <text x="48" y="201" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="21">Biomedical instrumentation. Embedded systems. IoT telemetry.</text>
-  <text x="48" y="269" fill="#94a3b8" font-family="monospace" font-size="14" letter-spacing="1">ITS / ELECTRICAL &amp; PROGRAMMING / @owengg22</text>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M865 155h35l14-22 20 55 22-104 22 137 22-66h34" stroke="#5eead4" stroke-width="3" opacity=".35"/>
-    <path class="signal" d="M865 155h35l14-22 20 55 22-104 22 137 22-66h34" stroke="#5eead4" stroke-width="3"/>
-    <rect x="1064" y="110" width="104" height="104" rx="12" stroke="#94a3b8" stroke-width="2"/>
-    <rect class="chip" x="1084" y="130" width="64" height="64" rx="5" stroke="#fbbf24" stroke-width="2"/>
-    <path d="M1034 155h30m104-17h42v-54m-42 101h62v55M1090 110V79m26 31V63m26 47V79m-52 135v31m26-31v47m26-47v31" stroke="#64748b" stroke-width="2"/>
-    <circle class="node" cx="1210" cy="79" r="5" stroke="#fbbf24" stroke-width="2"/>
-    <circle class="node" cx="1230" cy="245" r="5" stroke="#5eead4" stroke-width="2"/>
+  <rect width="1200" height="360" fill="#16122c"/>
+  <rect x="627" y="27" width="573" height="306" fill="url(#grid)"/>
+  <rect x="627" y="27" width="573" height="306" fill="url(#fade)"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="60" y="82" fill="#90f6df" font-size="19" letter-spacing="3" style="--delay:0s">ENGINEERING PORTFOLIO</text>
+    <text x="56" y="165" fill="#fff3e7" font-size="55" font-weight="700" style="--delay:.45s">Orleans Owen Syah</text>
+    <text x="60" y="213" fill="#ded0ff" font-family="Segoe UI, Arial, sans-serif" font-size="20" style="--delay:.9s">Biomedical instrumentation. Embedded systems. IoT telemetry.</text>
+    <text x="60" y="289" fill="#b9a6e8" font-size="16" letter-spacing="0.25" style="--delay:1.35s">ITS Team Sapuangin / Electrical &amp; Programming / @owengg22</text>
   </g>
+  <g class="heart">
+    <g class="piece" style="--delay:0.4s;--x:-93px;--y:-279px">
+      <use href="#pixel" x="900" y="244" fill="#ba468d"/>
+      <use href="#pixel" x="931" y="244" fill="#ba468d"/>
+      <use href="#pixel" x="900" y="213" fill="#ea407e"/>
+      <use href="#pixel" x="931" y="213" fill="#ea407e"/>
+    </g>
+    <g class="piece" style="--delay:1.6s;--x:-124px;--y:-248px">
+      <use href="#pixel" x="869" y="213" fill="#ea407e"/>
+      <use href="#pixel" x="869" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="838" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="869" y="151" fill="#ff739f"/>
+    </g>
+    <g class="piece" style="--delay:2.8s;--x:124px;--y:-248px">
+      <use href="#pixel" x="962" y="213" fill="#ea407e"/>
+      <use href="#pixel" x="962" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="993" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="962" y="151" fill="#ff739f"/>
+    </g>
+    <g class="piece" style="--delay:4.0s;--x:62px;--y:-217px">
+      <use href="#pixel" x="900" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="931" y="182" fill="#ff527c"/>
+      <use href="#pixel" x="900" y="151" fill="#ff739f"/>
+      <use href="#pixel" x="931" y="151" fill="#ff739f"/>
+    </g>
+    <g class="piece" style="--delay:5.2s;--x:-93px;--y:-186px">
+      <use href="#pixel" x="807" y="151" fill="#ff739f"/>
+      <use href="#pixel" x="838" y="151" fill="#ff739f"/>
+      <use href="#pixel" x="807" y="120" fill="#ff83aa"/>
+      <use href="#pixel" x="838" y="120" fill="#ff83aa"/>
+    </g>
+    <g class="piece" style="--delay:6.4s;--x:93px;--y:-186px">
+      <use href="#pixel" x="1024" y="151" fill="#ff739f"/>
+      <use href="#pixel" x="993" y="151" fill="#ff739f"/>
+      <use href="#pixel" x="1024" y="120" fill="#ff83aa"/>
+    </g>
+    <g class="piece" style="--delay:7.6s;--x:-62px;--y:-155px">
+      <use href="#pixel" x="838" y="89" fill="#ffafcb"/>
+      <use href="#pixel" x="869" y="89" fill="#ffafcb"/>
+      <use href="#pixel" x="869" y="120" fill="#ff83aa"/>
+      <use href="#pixel" x="900" y="120" fill="#ff83aa"/>
+      <use href="#pixel" x="931" y="120" fill="#ff83aa"/>
+    </g>
+    <g class="gold">
+      <use href="#pixel" x="962" y="89" fill="#ffce68"/>
+      <use href="#pixel" x="993" y="89" fill="#ffce68"/>
+      <use href="#pixel" x="962" y="120" fill="#ffce68"/>
+      <use href="#pixel" x="993" y="120" fill="#ffce68"/>
+    </g>
+  </g>
+  <use href="#star" class="spark" x="735" y="115" style="--delay:-0.0s"/>
+  <use href="#star" class="spark" x="1098" y="226" style="--delay:-0.7s"/>
+  <use href="#star" class="spark" x="784" y="276" style="--delay:-1.4s"/>
+  <use href="#star" class="spark" x="940" y="44" style="--delay:-2.1s"/>
 </svg>
