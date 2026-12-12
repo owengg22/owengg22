@@ -50,10 +50,8 @@
   <rect x="627" y="27" width="573" height="306" fill="url(#grid)"/>
   <rect x="627" y="27" width="573" height="306" fill="url(#fade)"/>
   <g font-family="Consolas, 'Liberation Mono', monospace">
-    <text x="60" y="82" fill="#90f6df" font-size="19" letter-spacing="3" style="--delay:0s">ENGINEERING PORTFOLIO</text>
-    <text x="56" y="165" fill="#fff3e7" font-size="55" font-weight="700" style="--delay:.45s">Orleans Owen Syah</text>
-    <text x="60" y="213" fill="#ded0ff" font-family="Segoe UI, Arial, sans-serif" font-size="20" style="--delay:.9s">Biomedical instrumentation. Embedded systems. IoT telemetry.</text>
-    <text x="60" y="289" fill="#b9a6e8" font-size="16" letter-spacing="0.25" style="--delay:1.35s">ITS Team Sapuangin / Electrical &amp; Programming / @owengg22</text>
+    <text x="56" y="172" fill="#fff3e7" font-size="55" font-weight="700" style="--delay:.45s">Orleans Owen Syah</text>
+    <text x="60" y="220" fill="#ded0ff" font-family="Segoe UI, Arial, sans-serif" font-size="20" style="--delay:.9s">Biomedical instrumentation. Embedded systems. IoT telemetry.</text>
   </g>
   <g class="heart">
     <g class="piece" style="--delay:0.4s;--x:-93px;--y:-279px">
